@@ -1,0 +1,95 @@
+===== INSERTION =====
+Inserted book 201 at index 1.
+Inserted book 211 at index 1.
+Inserted book 221 at index 1.
+Inserted book 202 at index 2.
+Inserted book 212 at index 2.
+Inserted book 222 at index 2.
+Inserted book 203 at index 3.
+
+----- Hash Table (Separate Chaining) -----
+Index 0: NULL
+Index 1: [201, Data Structures, Mark Allen] -> [211, C++ Programming, Bjarne] -> [221, Database Systems, Elmasri] -> NULL
+Index 2: [202, Computer Networks, Tanenbaum] -> [212, Operating Systems, Galvin] -> [222, Artificial Intelligence, Russell] -> NULL
+Index 3: [203, Discrete Mathematics, Rosen] -> NULL
+Index 4: NULL
+Index 5: NULL
+Index 6: NULL
+Index 7: NULL
+Index 8: NULL
+Index 9: NULL
+
+
+----- All Book IDs by Hash Index -----
+Index 0: (empty)
+Index 1: 201 -> 211 -> 221
+Index 2: 202 -> 212 -> 222
+Index 3: 203
+Index 4: (empty)
+Index 5: (empty)
+Index 6: (empty)
+Index 7: (empty)
+Index 8: (empty)
+Index 9: (empty)
+
+===== SEARCHING =====
+Book 212 found at index 2: [212, Operating Systems, Galvin]
+Book 999 not found.
+
+----- Hash Table (Separate Chaining) -----
+Index 0: NULL
+Index 1: [201, Data Structures, Mark Allen] -> [211, C++ Programming, Bjarne] -> [221, Database Systems, Elmasri] -> NULL
+Index 2: [202, Computer Networks, Tanenbaum] -> [212, Operating Systems, Galvin] -> [222, Artificial Intelligence, Russell] -> NULL
+Index 3: [203, Discrete Mathematics, Rosen] -> NULL
+Index 4: NULL
+Index 5: NULL
+Index 6: NULL
+Index 7: NULL
+Index 8: NULL
+Index 9: NULL
+
+===== UPDATING =====
+Updated book 211: [211, C++ Primer, Lippman]
+Book 999 not found. Nothing updated.
+
+----- Hash Table (Separate Chaining) -----
+Index 0: NULL
+Index 1: [201, Data Structures, Mark Allen] -> [211, C++ Primer, Lippman] -> [221, Database Systems, Elmasri] -> NULL
+Index 2: [202, Computer Networks, Tanenbaum] -> [212, Operating Systems, Galvin] -> [222, Artificial Intelligence, Russell] -> NULL
+Index 3: [203, Discrete Mathematics, Rosen] -> NULL
+Index 4: NULL
+Index 5: NULL
+Index 6: NULL
+Index 7: NULL
+Index 8: NULL
+Index 9: NULL
+
+===== DELETION =====
+Deleted book 221 from index 1.
+Book 999 not found. Nothing deleted.
+
+----- Hash Table (Separate Chaining) -----
+Index 0: NULL
+Index 1: [201, Data Structures, Mark Allen] -> [211, C++ Primer, Lippman] -> NULL
+Index 2: [202, Computer Networks, Tanenbaum] -> [212, Operating Systems, Galvin] -> [222, Artificial Intelligence, Russell] -> NULL
+Index 3: [203, Discrete Mathematics, Rosen] -> NULL
+Index 4: NULL
+Index 5: NULL
+Index 6: NULL
+Index 7: NULL
+Index 8: NULL
+Index 9: NULL
+
+
+----- All Book IDs by Hash Index -----
+Index 0: (empty)
+Index 1: 201 -> 211
+Index 2: 202 -> 212 -> 222
+Index 3: 203
+Index 4: (empty)
+Index 5: (empty)
+Index 6: (empty)
+Index 7: (empty)
+Index 8: (empty)
+Index 9: (empty)
+
